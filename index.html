@@ -113,14 +113,16 @@
         </div>
       </a>
 
-      <!-- Navigasi Desktop -->
-      <nav class="hidden items-center gap-7 text-sm font-semibold text-slate-600 md:flex">
-        <a href="#beranda" class="transition hover:text-sapphire-700">Beranda</a>
-        <a href="#lembaga" class="transition hover:text-sapphire-700">Lembaga</a>
-        <a href="#cek-status" class="transition hover:text-sapphire-700">Cek Status</a>
-      </nav>
+<!-- Pembungkus Menu Navigasi + Tombol Login Admin -->
+      <div class="flex items-center gap-6">
+        <!-- Navigasi Desktop -->
+        <nav class="hidden items-center gap-6 text-sm font-semibold text-slate-600 md:flex">
+          <a href="#beranda" class="transition hover:text-sapphire-700">Beranda</a>
+          <a href="#lembaga" class="transition hover:text-sapphire-700">Lembaga</a>
+          <a href="#cek-status" class="transition hover:text-sapphire-700">Cek Status</a>
+        </nav>
 
-      <div class="flex items-center gap-2">
+        <!-- Tombol Login Admin -->
         <button type="button" onclick="openAdminModal()"
           class="inline-flex items-center gap-1.5 rounded-xl border border-sapphire-200 bg-sapphire-50 px-3 py-2 text-[11px] sm:text-xs font-bold text-sapphire-900 transition hover:border-sapphire-400 hover:bg-sapphire-100">
           <svg class="h-3.5 w-3.5 sm:h-4 sm:w-4 text-sapphire-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
@@ -129,6 +131,7 @@
           <span class="hidden xs:inline sm:inline">Login Admin</span>
           <span class="sm:hidden">Admin</span>
         </button>
+      </div>
 
         <!-- Tombol Menu Mobile (Hamburger) -->
         <button type="button" onclick="toggleMobileMenu()" aria-label="Buka Menu"
